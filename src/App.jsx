@@ -15,6 +15,7 @@ import UserList from './components/UserList'
 import UserStatus from './components/UserStatus'
 import Weather from './components/Weather'
 import Counter from './components/Counter'
+import RandomNumberGenerator from './components/RandomNumberGenerator'
 
 
 
@@ -84,11 +85,15 @@ const App = () => {
       timeOfDay= "night"
       /> */}
 
-      {/* Challenge 8 - Counter using state */}
-      <Counter
+      {/* Challenge 8 - Counter using state and props */}
+      {/* <Counter
       counter={counter}
       setCounter={setCounter}
-      />
+      /> */}
+
+
+      {/* Challenge 9 - Generating a random number using state */}
+      <RandomNumberGenerator />
       
     </div>
   )
