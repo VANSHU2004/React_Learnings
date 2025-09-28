@@ -3,6 +3,7 @@
 // import Footer from './components/Footer'
 // import MainComponent from './components/MainComponent'
 // import WelcomeMessage from './components/WelcomeMessage'
+import { useState } from 'react'
 import Greeting from './components/Greeting'
 import Greetings from './components/Greetings'
 import JSXRules from './components/JSXRules'
@@ -13,13 +14,16 @@ import ProductList from './components/ProductList'
 import UserList from './components/UserList'
 import UserStatus from './components/UserStatus'
 import Weather from './components/Weather'
+import Counter from './components/Counter'
 
 
 
 const App = () => {
 
+  const [counter , setCounter] = useState(0)
+
   return (
-    <div className='h-screen w-screen p-10 text-xl font-bold'>
+    <div className='h-screen w-screen text-2xl font-bold'>
       {/* <OTPLogin/> */}
       {/* Challenge 1 */}
       {/* <Header />
@@ -80,6 +84,11 @@ const App = () => {
       timeOfDay= "night"
       /> */}
 
+      {/* Challenge 8 - Counter using state */}
+      <Counter
+      counter={counter}
+      setCounter={setCounter}
+      />
       
     </div>
   )
