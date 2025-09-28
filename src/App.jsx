@@ -3,6 +3,7 @@
 // import Footer from './components/Footer'
 // import MainComponent from './components/MainComponent'
 // import WelcomeMessage from './components/WelcomeMessage'
+import Greeting from './components/Greeting'
 import Greetings from './components/Greetings'
 import JSXRules from './components/JSXRules'
 import Person from './components/Person'
@@ -10,6 +11,8 @@ import Product from './components/Product'
 import ProductInfo from './components/ProductInfo'
 import ProductList from './components/ProductList'
 import UserList from './components/UserList'
+import UserStatus from './components/UserStatus'
+import Weather from './components/Weather'
 
 
 
@@ -61,6 +64,21 @@ const App = () => {
         <main> {children} </main>
       )
       */}
+
+      {/* Challenge 7- Conditional rendering */}
+
+      {/* <Weather 
+      temperature={23}
+      />
+
+      <UserStatus 
+      isLoggedIn={true}
+      isAdmin={false}
+      />
+
+      <Greeting
+      timeOfDay= "night"
+      /> */}
 
       
     </div>
